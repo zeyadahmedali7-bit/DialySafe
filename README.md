@@ -1,4 +1,4 @@
-# Safer Dialysis with Reinforcement Learning (Double DQN + Integrated Gradients)
+# 🩺 DialySafe: Safer Dialysis with Reinforcement Learning (Double DQN + Integrated Gradients)
 
 A reinforcement learning agent that learns how to set **ultrafiltration (fluid removal) during
 dialysis** for chronic kidney disease patients: removing enough excess fluid while avoiding
