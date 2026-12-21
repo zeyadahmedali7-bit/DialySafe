@@ -1,0 +1,16 @@
+{
+  "reference": {
+    "overload": 0.6750238537788391,
+    "removed": 0.0,
+    "sbp": 0.6337900757789612,
+    "dbp": 0.6382812857627869,
+    "hr": 0.5021387934684753,
+    "time": 0.0,
+    "age": 0.5227502584457397,
+    "albumin": 0.7925746440887451
+  },
+  "units": "normalized state (raw / env.SCALE)",
+  "source": "mean env.reset() start state over the 320 training patients of train.split_profiles()",
+  "reset_seeds": "0..319 (one per patient)",
+  "model_sha256": "e8cbc8644e4639e839bdb4a5fb92f3b8515d8d7191803428f59127ebe28662fe"
+}

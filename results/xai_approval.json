@@ -1,0 +1,13 @@
+{
+  "model_sha256": "e8cbc8644e4639e839bdb4a5fb92f3b8515d8d7191803428f59127ebe28662fe",
+  "convergence_passed": true,
+  "stability_passed": true,
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "report": "validation_report.md"
+}
